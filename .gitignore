@@ -1,0 +1,27 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Audio-/Video-Quellen und generierte Notausgaben (urheberrechtliches Material
+# bzw. jederzeit reproduzierbar – gehört nicht ins Repo)
+*.wav
+*.mp3
+*.webm
+*.mid
+*.musicxml
+*.ly
+*.pdf
+bespielmusik/
+korrekturen/
+out/
+out*/
+
+# generierte Notenblätter als Text
+*_trommel_noten.txt
+*_text_melodie.txt
+
+# persönliche Agent-Konfiguration
+.claude/
+.qwen/
+QWEN.md
